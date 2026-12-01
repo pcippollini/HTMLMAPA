@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "C4_3524402_004",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "CNPJ": "54169337000156", "IDCIDADE": "JACAREI", "NOMEFANTASIA": "54.169.337_JOSIANE_DE_SOUZA_ANGELIM", "RAZAOSOCIAL": "SWISSTECH", "ENDEE": "RUA_PROFESSORA_IRENE_DE_CAMARGO_PENTEADO_FARIA108__JARDIM_AMERICA_12322-040", "LATITUDE": -23.3178882, "LONGITUDE": -45.9836473, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T4+T5+M1+M2", "PRIORIDADE": "URGENTE", "PESO": 4.0, "ID_POLIGONO": "C4_3524402_004" }, "geometry": { "type": "Point", "coordinates": [ -45.9836473, -23.317888186007341 ] } }
+]
+}

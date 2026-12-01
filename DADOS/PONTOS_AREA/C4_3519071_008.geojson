@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "C4_3519071_008",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "CNPJ": "51722550000155", "IDCIDADE": "HORTOLANDIA", "NOMEFANTASIA": "VICTOR_HENRY", "RAZAOSOCIAL": "VICTOR_HENRY", "ENDEE": "RUA_ATILIO_PIRES_DE_MORAIS__365_13183-835", "LATITUDE": -22.8525222, "LONGITUDE": -47.225939, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T2", "PRIORIDADE": "URGENTE", "PESO": 1.0, "ID_POLIGONO": "C4_3519071_008" }, "geometry": { "type": "Point", "coordinates": [ -47.225939, -22.852522185938952 ] } },
+{ "type": "Feature", "properties": { "CNPJ": "05585581000194", "IDCIDADE": "HORTOLANDIA", "NOMEFANTASIA": null, "RAZAOSOCIAL": "S.L._DE_OLIVEIRA_PECAS", "ENDEE": "RUA CANDIDO FIGUEIREDO BREDA, 321, VILA SAO PEDRO, 13183-252, HORTOLÂNDIA, SP, BRASIL", "LATITUDE": -22.8550367, "LONGITUDE": -47.224671, "EVOLUCAO": "CLIENTE PRIORITÁRIO", "O QUE FAZER": "APLICAR T1", "PRIORIDADE": "FAMPE", "PESO": 0.0, "ID_POLIGONO": "C4_3519071_008" }, "geometry": { "type": "Point", "coordinates": [ -47.224671, -22.855036685939268 ] } }
+]
+}

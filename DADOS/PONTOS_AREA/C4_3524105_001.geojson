@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "C4_3524105_001",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "CNPJ": "25974011000101", "IDCIDADE": "ITUVERAVA", "NOMEFANTASIA": null, "RAZAOSOCIAL": "ANDRE_LUIZ_DE_OLIVEIRA_26661290803", "ENDEE": "RUA_CORONEL JOSÉ NUNES DA SILVA_973_CENTRO_14500-003_ITUVERAVA", "LATITUDE": -20.3303112, "LONGITUDE": -47.7794051, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T2", "PRIORIDADE": "URGENTE", "PESO": 1.0, "ID_POLIGONO": "C4_3524105_001" }, "geometry": { "type": "Point", "coordinates": [ -47.7794051, -20.330311185805598 ] } }
+]
+}

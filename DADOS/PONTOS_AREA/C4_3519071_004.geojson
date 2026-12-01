@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "C4_3519071_004",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "CNPJ": "39499294000183", "IDCIDADE": "HORTOLANDIA", "NOMEFANTASIA": "VALSU_MANUTENCAO", "RAZAOSOCIAL": "VALERIA_CRISTINA_CAMPAGNOLI_SERRALHERIA", "ENDEE": "RUA MANOEL JOÃO DA SILVA, 155, VILA INEMA, 13185-143, HORTOLÂNDIA, SP, BRASIL", "LATITUDE": -22.8829617, "LONGITUDE": -47.1792018, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T4+T5+M1+M2", "PRIORIDADE": "URGENTE", "PESO": 4.0, "ID_POLIGONO": "C4_3519071_004" }, "geometry": { "type": "Point", "coordinates": [ -47.1792018, -22.882961685943005 ] } }
+]
+}

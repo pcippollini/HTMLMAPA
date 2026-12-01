@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "C4_3554102_007",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "CNPJ": "54270827000144", "IDCIDADE": "TAUBATE", "NOMEFANTASIA": "NUNES_KIDS", "RAZAOSOCIAL": "NUNES_KIDS", "ENDEE": "FLAMBOYANT64__PIRACANGAGUA_12042-140", "LATITUDE": -23.0671013, "LONGITUDE": -45.6101584, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T2+T4+T5+M1+M2", "PRIORIDADE": "URGENTE", "PESO": 5.0, "ID_POLIGONO": "C4_3554102_007" }, "geometry": { "type": "Point", "coordinates": [ -45.6101584, -23.067101285968903 ] } }
+]
+}

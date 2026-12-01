@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "C4_3506706_001",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "CNPJ": "50518106000150", "IDCIDADE": "BOA ESPERANCA DO SUL", "NOMEFANTASIA": "P_R_JATEAMENTO_MAQUINAS_E_EQUIPAMENTOS", "RAZAOSOCIAL": "PR_JATEAMENTO", "ENDEE": "ANTONIO PEREIRA BEZERRA, 727, PARQUE RESIDENCIAL DAS PALMEIRAS III, BOA ESPERANÇA DO SUL", "LATITUDE": -21.9828372, "LONGITUDE": -48.3787917, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T2", "PRIORIDADE": "URGENTE", "PESO": 1.0, "ID_POLIGONO": "C4_3506706_001" }, "geometry": { "type": "Point", "coordinates": [ -48.3787917, -21.982837185846527 ] } }
+]
+}

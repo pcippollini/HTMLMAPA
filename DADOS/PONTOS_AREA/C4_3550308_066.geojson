@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "C4_3550308_066",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "CNPJ": "64967818000160", "IDCIDADE": "SAO PAULO", "NOMEFANTASIA": "CAMILA_DOS_SANTOS_MENEZES", "RAZAOSOCIAL": "64.967.818_CAMILA_DOS_SANTOS_MENEZES", "ENDEE": "RUA FORTE DO GUARA, 48, JARDIM IPORA, 04865-100, SÃO PAULO, SP, BRASIL", "LATITUDE": -23.7831858, "LONGITUDE": -46.713005, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T2+T4+T5+M1+M2", "PRIORIDADE": "URGENTE", "PESO": 5.0, "ID_POLIGONO": "C4_3550308_066" }, "geometry": { "type": "Point", "coordinates": [ -46.713005, -23.783185786088506 ] } }
+]
+}

@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "C4_3550308_141",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "CNPJ": "60476346000192", "IDCIDADE": "SAO PAULO", "NOMEFANTASIA": "WEE_PET_CARE", "RAZAOSOCIAL": "WEE_PET_CARE", "ENDEE": "SANTA CATARINA_371_VILA ALEXANDRIA_SÃO PAULO_04635-001", "LATITUDE": -23.6396534, "LONGITUDE": -46.6686921, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR M2", "PRIORIDADE": "URGENTE", "PESO": 1.0, "ID_POLIGONO": "C4_3550308_141" }, "geometry": { "type": "Point", "coordinates": [ -46.6686921, -23.639653386062147 ] } }
+]
+}

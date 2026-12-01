@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "C4_3551702_004",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "CNPJ": "53358323000118", "IDCIDADE": "SERTAOZINHO", "NOMEFANTASIA": "JOSE_AUGUSTO_ALVES_PREZOTO", "RAZAOSOCIAL": "53.358.323_JOSE_AUGUSTO_ALVES_PREZOTO", "ENDEE": "RUA GUILHERME SVERZUT, 27, CONJUNTO HABITACIONAL ANTÔNIO NADALETTO MAZZER, 14177-085, SERTÃOZINHO, SP, BRASIL", "LATITUDE": -21.1362513, "LONGITUDE": -48.002706, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T4+T5+M1+M2", "PRIORIDADE": "URGENTE", "PESO": 4.0, "ID_POLIGONO": "C4_3551702_004" }, "geometry": { "type": "Point", "coordinates": [ -48.002706, -21.136251285802867 ] } }
+]
+}

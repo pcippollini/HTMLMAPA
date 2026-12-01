@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "C4_3531902_001",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "CNPJ": "54707453000181", "IDCIDADE": "Morro Agudo", "NOMEFANTASIA": "FABRICIO VIEIRA DE SOUSA", "RAZAOSOCIAL": "54.707.453 FABRICIO VIEIRA DE SOUSA", "ENDEE": "RUA ILDO RISSATO, 95, JARDIM DAS VEREDAS, 14645-052, MORRO AGUDO, SP, BRASIL", "LATITUDE": -20.7204449, "LONGITUDE": -48.0460793, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T3", "PRIORIDADE": "URGENTE", "PESO": 1.0, "ID_POLIGONO": "C4_3531902_001" }, "geometry": { "type": "Point", "coordinates": [ -48.0460793, -20.720444885798795 ] } }
+]
+}

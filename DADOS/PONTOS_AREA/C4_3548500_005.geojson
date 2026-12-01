@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "C4_3548500_005",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "CNPJ": "55942251000187", "IDCIDADE": "SANTOS", "NOMEFANTASIA": "O_PNEU_TA_ON!", "RAZAOSOCIAL": "QUEIROZ_BARONE_COMERCIO_DE_PNEUS_LTDA", "ENDEE": "AVENIDA_GOVERNADOR_MARIO_COVAS_JUNIOR634__ESTUARIO_11020-300", "LATITUDE": -23.9656088, "LONGITUDE": -46.302802, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T3", "PRIORIDADE": "URGENTE", "PESO": 1.0, "ID_POLIGONO": "C4_3548500_005" }, "geometry": { "type": "Point", "coordinates": [ -46.302802, -23.965608786123671 ] } }
+]
+}

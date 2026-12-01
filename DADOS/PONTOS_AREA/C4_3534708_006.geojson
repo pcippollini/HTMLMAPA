@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "C4_3534708_006",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "CNPJ": "51991958000122", "IDCIDADE": "Ourinhos", "NOMEFANTASIA": "CERAMICA SANTA BARBARA", "RAZAOSOCIAL": "CERAMICA DE TELHAS SANTA BARBARA LTDA", "ENDEE": "ALPINO BURATTI, 901, VILA SÃO FRANCISCO, 19905-170, Ourinhos, SP, BRASIL", "LATITUDE": -23.0030635, "LONGITUDE": -49.87475, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T2", "PRIORIDADE": "URGENTE", "PESO": 1.0, "ID_POLIGONO": "C4_3534708_006" }, "geometry": { "type": "Point", "coordinates": [ -49.87475, -23.003063485959679 ] } }
+]
+}

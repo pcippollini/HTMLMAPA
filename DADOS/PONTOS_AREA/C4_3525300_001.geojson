@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "C4_3525300_001",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "CNPJ": "50773002000191", "IDCIDADE": "JAU", "NOMEFANTASIA": "JANAINA__FERREIRA_DOMINGOS", "RAZAOSOCIAL": "50.773.002_FLAVIO_FERREIRA_DOMINGOS", "ENDEE": "RUA WALDOMIRO SORANI, 500, RESIDENCIAL CIDADE ALTA, 17214-320, JAÚ, SP, BRASIL", "LATITUDE": -22.2769149, "LONGITUDE": -48.510082, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR M1+M2", "PRIORIDADE": "URGENTE", "PESO": 2.0, "ID_POLIGONO": "C4_3525300_001" }, "geometry": { "type": "Point", "coordinates": [ -48.510082, -22.2769148858725 ] } }
+]
+}

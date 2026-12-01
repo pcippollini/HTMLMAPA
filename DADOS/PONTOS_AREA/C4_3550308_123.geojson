@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "C4_3550308_123",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "CNPJ": "22829439000164", "IDCIDADE": "SAO_PAULO", "NOMEFANTASIA": "BINHO_MOTOS", "RAZAOSOCIAL": "BINHO_MOTOS", "ENDEE": "ANDRE_DE_ALMEIDA965__CIDADE_SAO_MATEUS_03950-000", "LATITUDE": -23.5929294, "LONGITUDE": -46.4848249, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T4+T5", "PRIORIDADE": "URGENTE", "PESO": 2.0, "ID_POLIGONO": "C4_3550308_123" }, "geometry": { "type": "Point", "coordinates": [ -46.4848249, -23.5929293860538 ] } },
+{ "type": "Feature", "properties": { "CNPJ": "23592522000125", "IDCIDADE": "São Paulo", "NOMEFANTASIA": "DR SHOP", "RAZAOSOCIAL": "DR JOIAS COMERCIO DE BIJUTERIAS LTDA", "ENDEE": "ANGELO DE CANDIA, 320, CIDADE SÃO MATEUS, 03958-000, São Paulo, SP, BRASIL", "LATITUDE": -23.5933171, "LONGITUDE": -46.4870346, "EVOLUCAO": "JORNADA", "O QUE FAZER": "APLICAR T3", "PRIORIDADE": "NORMATIVA", "PESO": 0.0, "ID_POLIGONO": "C4_3550308_123" }, "geometry": { "type": "Point", "coordinates": [ -46.4870346, -23.593317086053872 ] } }
+]
+}

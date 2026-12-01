@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "C4_3502804_009",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "CNPJ": "67345728000126", "IDCIDADE": "ARACATUBA", "NOMEFANTASIA": "MARLI_MODAS", "RAZAOSOCIAL": "MARLI_MODAS", "ENDEE": "RUA_DUQUE DE CAXIAS_2585_CENTRO_16010-410_ARACATUBA", "LATITUDE": -21.2283875, "LONGITUDE": -50.4439685, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR M2", "PRIORIDADE": "URGENTE", "PESO": 1.0, "ID_POLIGONO": "C4_3502804_009" }, "geometry": { "type": "Point", "coordinates": [ -50.4439685, -21.228387485805325 ] } }
+]
+}

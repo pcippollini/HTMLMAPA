@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "C4_3523107_004",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "CNPJ": "48273761000143", "IDCIDADE": "ARUJA", "NOMEFANTASIA": "ARUJÁ_CAFÉ_CARAMELLO", "RAZAOSOCIAL": "ARUJÁ_CAFÉ_CARAMELLO", "ENDEE": "DAS LARANJEIRAS, 115, ARUJÁ COUNTRY CLUB, ARUJÁ", "LATITUDE": -23.4236223, "LONGITUDE": -46.3259184, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T4+T5+M2", "PRIORIDADE": "URGENTE", "PESO": 3.0, "ID_POLIGONO": "C4_3523107_004" }, "geometry": { "type": "Point", "coordinates": [ -46.3259184, -23.423622286024692 ] } }
+]
+}

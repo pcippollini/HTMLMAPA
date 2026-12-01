@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "C4_3518800_010",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "CNPJ": "37854127000188", "IDCIDADE": "GUARULHOS", "NOMEFANTASIA": "RENATO_DE_OLIVEIRA_COSTA", "RAZAOSOCIAL": "37.854.127_RENATO_DE_OLIVEIRA_COSTA", "ENDEE": "RUA RUBENS TABORDA, 1180, JARDIM PONTE ALTA I, 07179-220, GUARULHOS, SP, BRASIL", "LATITUDE": -23.3962829, "LONGITUDE": -46.4187758, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T2+T4+T5+M2", "PRIORIDADE": "URGENTE", "PESO": 4.0, "ID_POLIGONO": "C4_3518800_010" }, "geometry": { "type": "Point", "coordinates": [ -46.4187758, -23.396282886020156 ] } }
+]
+}

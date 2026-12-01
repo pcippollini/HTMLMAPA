@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "C4_3512001_001",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "CNPJ": "17163003000149", "IDCIDADE": "COLINA", "NOMEFANTASIA": "DANIELA_DA_SILVA_ROMAO_DA_CRUZ", "RAZAOSOCIAL": "17.163.003_DANIELA_DA_SILVA_ROMAO_DA_CRUZ", "ENDEE": "RUA HENRIQUE PARO, 361, VILA FABRI, 14772-050, COLINA, SP, BRASIL", "LATITUDE": -20.720058, "LONGITUDE": -48.5384246, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T3", "PRIORIDADE": "URGENTE", "PESO": 1.0, "ID_POLIGONO": "C4_3512001_001" }, "geometry": { "type": "Point", "coordinates": [ -48.5384246, -20.720057985798775 ] } }
+]
+}

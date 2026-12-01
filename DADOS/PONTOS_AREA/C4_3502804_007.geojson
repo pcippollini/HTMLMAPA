@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "C4_3502804_007",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "CNPJ": "50832758000164", "IDCIDADE": "ARACATUBA", "NOMEFANTASIA": "CARDAN_RIBEIRAO", "RAZAOSOCIAL": "CARDAN_RIBEIRAO", "ENDEE": "AVENIDA_JORGE_MELLEM_REZEK__3466_16075-405", "LATITUDE": -21.1832569, "LONGITUDE": -50.4666471, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR M2", "PRIORIDADE": "URGENTE", "PESO": 1.0, "ID_POLIGONO": "C4_3502804_007" }, "geometry": { "type": "Point", "coordinates": [ -50.4666471, -21.183256885804056 ] } }
+]
+}

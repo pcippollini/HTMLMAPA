@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "C4_3550308_136",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "CNPJ": "19655578000104", "IDCIDADE": "SAO_PAULO", "NOMEFANTASIA": "JB_REFORMAS_E_CONSTRUCOES", "RAZAOSOCIAL": "CENTRAL_DE_CONSTRUCAO_LTDA", "ENDEE": "PAULA FERREIRA, 414, PIRITUBA, 02916-000, SÃO PAULO_02916-000", "LATITUDE": -23.5019919, "LONGITUDE": -46.7032518, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T3", "PRIORIDADE": "URGENTE", "PESO": 1.0, "ID_POLIGONO": "C4_3550308_136" }, "geometry": { "type": "Point", "coordinates": [ -46.7032518, -23.50199188603797 ] } }
+]
+}

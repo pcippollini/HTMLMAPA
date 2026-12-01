@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "C4_3530607_006",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "CNPJ": "64265337000103", "IDCIDADE": "Mogi Das Cruzes", "NOMEFANTASIA": "LUIZ ANTONIO MARTINS", "RAZAOSOCIAL": "64.265.337 LUIZ ANTONIO MARTINS", "ENDEE": "DAS ORQUÍDEAS, 95, PARQUE DOS LAGOS, 08771-340, Mogi Das Cruzes, SP, BRASIL", "LATITUDE": -23.4690589, "LONGITUDE": -46.2687558, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T3", "PRIORIDADE": "URGENTE", "PESO": 1.0, "ID_POLIGONO": "C4_3530607_006" }, "geometry": { "type": "Point", "coordinates": [ -46.2687558, -23.469058886032379 ] } }
+]
+}

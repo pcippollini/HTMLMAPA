@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "C4_3510500_004",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "CNPJ": "39634446000103", "IDCIDADE": "Caraguatatuba", "NOMEFANTASIA": "BAMCELL", "RAZAOSOCIAL": "39.634.446 EDVAN DA SILVA EMIDIO", "ENDEE": "GUILHERME DE ALMEIDA, 832, MORRO DO ALGODÃO, 11671-000, Caraguatatuba, SP, BRASIL", "LATITUDE": -23.6761166, "LONGITUDE": -45.4436614, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T2", "PRIORIDADE": "URGENTE", "PESO": 1.0, "ID_POLIGONO": "C4_3510500_004" }, "geometry": { "type": "Point", "coordinates": [ -45.4436614, -23.676116586068712 ] } }
+]
+}

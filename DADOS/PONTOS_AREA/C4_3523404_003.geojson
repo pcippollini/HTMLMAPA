@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "C4_3523404_003",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "CNPJ": "68573795000160", "IDCIDADE": "Itatiba", "NOMEFANTASIA": "RICHARD UNTENWERG KRISAN", "RAZAOSOCIAL": "68.573.795 RICHARD UNTENWERG KRISAN", "ENDEE": "MARIANO LATORRE, 100, CONDOMINIO RESIDENCIAL BEIJA-FLOR, 13255-065, Itatiba, SP, BRASIL", "LATITUDE": -23.0207034, "LONGITUDE": -46.8278728, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T2", "PRIORIDADE": "URGENTE", "PESO": 1.0, "ID_POLIGONO": "C4_3523404_003" }, "geometry": { "type": "Point", "coordinates": [ -46.8278728, -23.020703385962179 ] } }
+]
+}

@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "C4_3516309_002",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "CNPJ": "50823281000150", "IDCIDADE": "Francisco Morato", "NOMEFANTASIA": "DROGARIA ELEITA", "RAZAOSOCIAL": "DROGARIA ELEITA LTDA", "ENDEE": "ULISSES GUIMARÃES, 1301, VILA GUILHERME, 07998-100, Francisco Morato, SP, BRASIL", "LATITUDE": -23.2943272, "LONGITUDE": -46.7328594, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T3", "PRIORIDADE": "URGENTE", "PESO": 1.0, "ID_POLIGONO": "C4_3516309_002" }, "geometry": { "type": "Point", "coordinates": [ -46.7328594, -23.294327186003606 ] } }
+]
+}

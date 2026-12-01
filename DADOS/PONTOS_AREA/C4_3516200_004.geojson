@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "C4_3516200_004",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "CNPJ": "43302031000100", "IDCIDADE": "FRANCA", "NOMEFANTASIA": "JESSICA_SOUZA_VIEIRA", "RAZAOSOCIAL": "43.302.031_JESSICA_DE_SOUZA_VIEIRA", "ENDEE": "RUA ANTÔNIO BERDU GEIA, 202, JARDIM PAINEIRAS, 14407-767, FRANCA, SP, BRASIL", "LATITUDE": -20.4713541, "LONGITUDE": -47.4152399, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T4+T5+M1+M2", "PRIORIDADE": "URGENTE", "PESO": 4.0, "ID_POLIGONO": "C4_3516200_004" }, "geometry": { "type": "Point", "coordinates": [ -47.4152399, -20.471354085801917 ] } }
+]
+}

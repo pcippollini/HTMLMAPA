@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "C4_3539806_003",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "CNPJ": "52737281000163", "IDCIDADE": "POA", "NOMEFANTASIA": "EMERSON_ANDRADE_FERREIRA_AVELINO", "RAZAOSOCIAL": "52.737.281_EMERSON_ANDRADE_FERREIRA_AVELINO", "ENDEE": "RUA FARID DOMINGUES, 29, JARDIM SÃO JOSÉ, 08564-800, POÁ, SP, BRASIL", "LATITUDE": -23.54546, "LONGITUDE": -46.3550767, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T4+T5", "PRIORIDADE": "URGENTE", "PESO": 2.0, "ID_POLIGONO": "C4_3539806_003" }, "geometry": { "type": "Point", "coordinates": [ -46.3550767, -23.545459986045483 ] } }
+]
+}

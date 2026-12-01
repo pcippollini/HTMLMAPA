@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "C4_3546900_001",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "CNPJ": "47509903000166", "IDCIDADE": "SANTA_LUCIA", "NOMEFANTASIA": "ELIANA_APARECIDA_MARCIANO_41150005890", "RAZAOSOCIAL": "CIDA_ATELIE", "ENDEE": "RUA_BENTO_DE_ABREU338__CENTRO_14825-009", "LATITUDE": -21.6850046, "LONGITUDE": -48.0828576, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T4+T5+M1+M2", "PRIORIDADE": "URGENTE", "PESO": 4.0, "ID_POLIGONO": "C4_3546900_001" }, "geometry": { "type": "Point", "coordinates": [ -48.0828576, -21.68500458582584 ] } }
+]
+}

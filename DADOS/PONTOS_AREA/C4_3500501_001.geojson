@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "C4_3500501_001",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "CNPJ": "21886164000138", "IDCIDADE": "AGUAS DE LINDOIA", "NOMEFANTASIA": "MPK_TRICOT", "RAZAOSOCIAL": "MPK_TRICOT_LTDA", "ENDEE": "RUA RIO DE JANEIRO, 1791, JARDIM SÃO FRANCISCO, 13940-194, ÁGUAS DE LINDÓIA, SP, BRASIL", "LATITUDE": -22.4868537, "LONGITUDE": -46.6331191, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR M1+M2", "PRIORIDADE": "URGENTE", "PESO": 2.0, "ID_POLIGONO": "C4_3500501_001" }, "geometry": { "type": "Point", "coordinates": [ -46.6331191, -22.486853685894385 ] } }
+]
+}

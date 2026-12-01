@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "C4_3547304_001",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "CNPJ": "42759025000113", "IDCIDADE": "SANTANA_DE_PARNAIBA", "NOMEFANTASIA": null, "RAZAOSOCIAL": "42.759.025_ANDRE_LUIZ_CAMARGO_GIOVANI_LOURENCO", "ENDEE": "RUA_DOS COQUEIROS_166_PARQUE SANTANA_06515-020_SANTANA_DE_PARNAIBA", "LATITUDE": -23.4687748, "LONGITUDE": -46.8999851, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T2+T3", "PRIORIDADE": "URGENTE", "PESO": 2.0, "ID_POLIGONO": "C4_3547304_001" }, "geometry": { "type": "Point", "coordinates": [ -46.8999851, -23.468774786032295 ] } }
+]
+}

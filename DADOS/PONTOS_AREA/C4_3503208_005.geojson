@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "C4_3503208_005",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "CNPJ": "57754341000170", "IDCIDADE": "ARARAQUARA", "NOMEFANTASIA": "GESIEL_MAGALINI_GIMENES", "RAZAOSOCIAL": "57.754.341_GESIEL_MAGALINI_GIMENES", "ENDEE": "RUA AMERICO CAMBIAGHI, 67, RESIDENCIAL CAMBUY, 14805-413, ARARAQUARA, SP, BRASIL", "LATITUDE": -21.7593324, "LONGITUDE": -48.1849009, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR M1+M2", "PRIORIDADE": "URGENTE", "PESO": 2.0, "ID_POLIGONO": "C4_3503208_005" }, "geometry": { "type": "Point", "coordinates": [ -48.1849009, -21.759332385830476 ] } }
+]
+}

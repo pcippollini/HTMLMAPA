@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "C4_3538006_002",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "CNPJ": "60209729000102", "IDCIDADE": "PINDAMONHANGABA", "NOMEFANTASIA": "IDEAU_RACOES_E_ACESSORIOS", "RAZAOSOCIAL": "DANILO_NUNES_RAMOS", "ENDEE": "AVENIDA ABEL CORREA GUIMARAES, 1251, GALEGA, 12420-680, PINDAMONHANGABA, SP, BRASIL", "LATITUDE": -22.936693, "LONGITUDE": -45.4757695, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T5", "PRIORIDADE": "URGENTE", "PESO": 1.0, "ID_POLIGONO": "C4_3538006_002" }, "geometry": { "type": "Point", "coordinates": [ -45.4757695, -22.936692985950369 ] } }
+]
+}

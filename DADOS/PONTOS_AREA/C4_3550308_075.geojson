@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "C4_3550308_075",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "CNPJ": "30714948000170", "IDCIDADE": "SAO_PAULO", "NOMEFANTASIA": "SACOLAO_E_CASA_DO_NORTE", "RAZAOSOCIAL": "SACOLAO_E_CASA_DO_NORTE", "ENDEE": "RUA_AFONSO_DOS_SANTOS__307_05663-030", "LATITUDE": -23.7650765, "LONGITUDE": -46.7604189, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T4+T5+M1+M2", "PRIORIDADE": "URGENTE", "PESO": 4.0, "ID_POLIGONO": "C4_3550308_075" }, "geometry": { "type": "Point", "coordinates": [ -46.7604189, -23.765076486085068 ] } }
+]
+}

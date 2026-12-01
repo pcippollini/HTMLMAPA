@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "C4_3506508_007",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "CNPJ": "04094915000164", "IDCIDADE": "BIRIGUI", "NOMEFANTASIA": "FRUTDELLYS_RECANTO_VERDE", "RAZAOSOCIAL": "FRUTDELLYS_RECANTO_VERDE", "ENDEE": "RUA VITORIO CANTIZANI, 34, DISTRITO INDUSTRIAL JORGE ISSA JUNIOR, 16204-438, BIRIGUI, BRASIL_16201-300", "LATITUDE": -21.269896, "LONGITUDE": -50.3236504, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T4", "PRIORIDADE": "URGENTE", "PESO": 1.0, "ID_POLIGONO": "C4_3506508_007" }, "geometry": { "type": "Point", "coordinates": [ -50.3236504, -21.269895985806674 ] } }
+]
+}

@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "C4_3550308_084",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "CNPJ": "59724366000156", "IDCIDADE": "SAO PAULO", "NOMEFANTASIA": "WILLIAM_DOS_SANTOS", "RAZAOSOCIAL": "59.724.366_WILLIAM_DOS_SANTOS", "ENDEE": "RUA ANTÔNIO GUILHERME RIBEIRO RIBAS, 70, JARDIM GUANHEMBU, 04814-580, SÃO PAULO, SP, BRASIL", "LATITUDE": -23.72895, "LONGITUDE": -46.68106, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T4+T5+M1+M2", "PRIORIDADE": "URGENTE", "PESO": 4.0, "ID_POLIGONO": "C4_3550308_084" }, "geometry": { "type": "Point", "coordinates": [ -46.68106, -23.728949986078412 ] } }
+]
+}

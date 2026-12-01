@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "C4_3518800_009",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "CNPJ": "48706833000107", "IDCIDADE": "GUARULHOS", "NOMEFANTASIA": "GABRIEL_DE_ASSIS", "RAZAOSOCIAL": "GABRIEL_DE_ASSIS_59717434816", "ENDEE": "RUA LUIGI RICCITELLI, 173, VILA FLORA, 07042-140, GUARULHOS, SP, BRASIL", "LATITUDE": -23.4912947, "LONGITUDE": -46.5562388, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T4+T5+M1+M2", "PRIORIDADE": "URGENTE", "PESO": 4.0, "ID_POLIGONO": "C4_3518800_009" }, "geometry": { "type": "Point", "coordinates": [ -46.5562388, -23.491294686036099 ] } }
+]
+}

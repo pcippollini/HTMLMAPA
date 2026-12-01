@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "C4_3524402_005",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "CNPJ": "48187888000140", "IDCIDADE": "JACAREI", "NOMEFANTASIA": "EMPORIO_DO_NEM", "RAZAOSOCIAL": "48.187.888_JHESOLI_ROBERTA_RIBEIRO", "ENDEE": "VEREADOR_EGIDIO_ANTONIO_COIMBRA_381_RESIDENCIAL_PARQUE_DOS_SINOS_JACAREI_12328-513", "LATITUDE": -23.2796748, "LONGITUDE": -45.9603874, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T4+T5+M1+M2", "PRIORIDADE": "URGENTE", "PESO": 4.0, "ID_POLIGONO": "C4_3524402_005" }, "geometry": { "type": "Point", "coordinates": [ -45.9603874, -23.279674786001237 ] } }
+]
+}
