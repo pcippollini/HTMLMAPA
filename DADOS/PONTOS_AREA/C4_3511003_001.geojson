@@ -1,8 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "C4_3511003_001",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "CNPJ": "64117520000161", "IDCIDADE": "CASTILHO", "NOMEFANTASIA": "ODEMILSON_DE_SOUSA_CAMPOS", "RAZAOSOCIAL": "64.117.520_ODEMILSON_DE_SOUSA_CAMPOS", "ENDEE": "RUA SEVERINO FRANCISCO DOS SANTOS, 433, LOTEAMENTO CAMINHO DAS AGUAS, 16920-202, CASTILHO, SP, BRASIL", "LATITUDE": -20.8767832, "LONGITUDE": -51.4961153, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR M2", "PRIORIDADE": "URGENTE", "PESO": 1.0, "ID_POLIGONO": "C4_3511003_001" }, "geometry": { "type": "Point", "coordinates": [ -51.4961153, -20.876783185798971 ] } }
-]
-}

@@ -1,9 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "C4_3509502_020",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "CNPJ": "49131471000128", "IDCIDADE": "CAMPINAS", "NOMEFANTASIA": "MERCADINHO_DA_ECONOMIA", "RAZAOSOCIAL": "MERCADINHO_DA_ECONOMIA", "ENDEE": "AVENIDA_JOSÉ PACHECO_1_CIDADE SATÉLITE ÍRIS_13059-670_CAMPINAS", "LATITUDE": -22.9511032, "LONGITUDE": -47.1629466, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR M2", "PRIORIDADE": "URGENTE", "PESO": 1.0, "ID_POLIGONO": "C4_3509502_020" }, "geometry": { "type": "Point", "coordinates": [ -47.1629466, -22.951103185952366 ] } },
-{ "type": "Feature", "properties": { "CNPJ": "43292619000120", "IDCIDADE": "Hortolândia", "NOMEFANTASIA": "ADEGA DA TORRE", "RAZAOSOCIAL": "43.292.619 JONATHAS DE ALMEIDA MACEDO", "ENDEE": "DA EMANCIPAÇÃO, 262, PARQUE DOS PINHEIROS, 13184-654, Hortolândia, SP, BRASIL", "LATITUDE": -22.9456133, "LONGITUDE": -47.15578, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T2", "PRIORIDADE": "URGENTE", "PESO": 1.0, "ID_POLIGONO": "C4_3509502_020" }, "geometry": { "type": "Point", "coordinates": [ -47.15578, -22.945613285951623 ] } }
-]
-}

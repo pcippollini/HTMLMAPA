@@ -1,8 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "C4_3506003_003",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "CNPJ": "31669877000101", "IDCIDADE": "BAURU", "NOMEFANTASIA": "CRISRTE", "RAZAOSOCIAL": "CRISRTE", "ENDEE": "LINDA_BIANCO_LEARDINI210__JARDIM_TV_17021-874", "LATITUDE": -22.2857878, "LONGITUDE": -49.0852651, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR M2", "PRIORIDADE": "URGENTE", "PESO": 1.0, "ID_POLIGONO": "C4_3506003_003" }, "geometry": { "type": "Point", "coordinates": [ -49.0852651, -22.285787785873381 ] } }
-]
-}

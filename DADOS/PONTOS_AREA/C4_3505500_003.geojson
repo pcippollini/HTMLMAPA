@@ -1,8 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "C4_3505500_003",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "CNPJ": "28353171000113", "IDCIDADE": "BARRETOS", "NOMEFANTASIA": "ATSI_MECANICA", "RAZAOSOCIAL": "ATSI_PECAS_E_SERVICOS_AUTOMOTIVOS_LTDA", "ENDEE": "AVENIDA_FRATERNIDADE_PAULISTA2533__JARDIM_ARIZONA_14781-271", "LATITUDE": -20.5425442, "LONGITUDE": -48.6045566, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T3", "PRIORIDADE": "URGENTE", "PESO": 1.0, "ID_POLIGONO": "C4_3505500_003" }, "geometry": { "type": "Point", "coordinates": [ -48.6045566, -20.542544185800615 ] } }
-]
-}

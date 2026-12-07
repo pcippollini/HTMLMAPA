@@ -1,8 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "C4_3508603_001",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "CNPJ": "08654087000122", "IDCIDADE": "CACHOEIRA PAULISTA", "NOMEFANTASIA": null, "RAZAOSOCIAL": "CLAUDIA_MARIA_DE_CARVALHO_AMORIM", "ENDEE": "RUA RANGEL PESTANA, 137, MARGEM ESQUERDA, 12630-000, CACHOEIRA PAULISTA, SP, BRASIL", "LATITUDE": -22.6588249, "LONGITUDE": -45.0150546, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T3", "PRIORIDADE": "URGENTE", "PESO": 1.0, "ID_POLIGONO": "C4_3508603_001" }, "geometry": { "type": "Point", "coordinates": [ -45.0150546, -22.658824885914289 ] } }
-]
-}

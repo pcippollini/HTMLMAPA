@@ -1,8 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "C4_3509254_001",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "CNPJ": "19145683000101", "IDCIDADE": "ESTRELA_DO_NORTE", "NOMEFANTASIA": null, "RAZAOSOCIAL": "MARCIO_ANTUNES_30770727859", "ENDEE": "RUA_EMBAUVA_170_PARAFUSO_11950-000_JURUPEBA", "LATITUDE": -24.7322205, "LONGITUDE": -48.1374042, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T3", "PRIORIDADE": "URGENTE", "PESO": 1.0, "ID_POLIGONO": "C4_3509254_001" }, "geometry": { "type": "Point", "coordinates": [ -48.1374042, -24.732220486291563 ] } }
-]
-}

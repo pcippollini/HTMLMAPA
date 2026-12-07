@@ -1,8 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "C4_3507605_003",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "CNPJ": "05002095000104", "IDCIDADE": "Bragança Paulista", "NOMEFANTASIA": "JOMAQ TRATORES", "RAZAOSOCIAL": "JOMAQ TRATORES E IRRIGACAO LTDA", "ENDEE": "DINAMARCA, 227, RECANTO ELIZABETH, 12903-330, Bragança Paulista, SP, BRASIL", "LATITUDE": -22.9457509, "LONGITUDE": -46.5558013, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T3", "PRIORIDADE": "URGENTE", "PESO": 1.0, "ID_POLIGONO": "C4_3507605_003" }, "geometry": { "type": "Point", "coordinates": [ -46.5558013, -22.945750885951629 ] } }
-]
-}
