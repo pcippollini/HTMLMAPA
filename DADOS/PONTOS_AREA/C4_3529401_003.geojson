@@ -1,8 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "C4_3529401_003",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "CNPJ": "20104762000145", "IDCIDADE": "MAUA", "NOMEFANTASIA": "BRUNA_FREITAS_DOS_SANTOS", "RAZAOSOCIAL": "20.104.762_BRUNA_FREITAS_DOS_SANTOS", "ENDEE": "RUA EDMIR BOZZATO, 64, JARDIM ITAPARK, 09351-685, MAUÁ, SP, BRASIL", "LATITUDE": -23.678757, "LONGITUDE": -46.4312581, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T4+T5", "PRIORIDADE": "URGENTE", "PESO": 2.0, "ID_POLIGONO": "C4_3529401_003" }, "geometry": { "type": "Point", "coordinates": [ -46.4312581, -23.678756986069164 ] } }
-]
-}

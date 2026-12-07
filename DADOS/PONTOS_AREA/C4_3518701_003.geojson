@@ -1,8 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "C4_3518701_003",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "CNPJ": "42359714000130", "IDCIDADE": "GUARUJA", "NOMEFANTASIA": "EDS_FINANCEIROS", "RAZAOSOCIAL": "EDS_CONSULTORIA_E_SERVICOS_FINANCEIROS_LTDA", "ENDEE": "RUA MARIVALDO FERNANDES, 420, ENSEADA, 11440-050, GUARUJÁ, SP, BRASIL", "LATITUDE": -23.984783, "LONGITUDE": -46.2489031, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T5", "PRIORIDADE": "URGENTE", "PESO": 1.0, "ID_POLIGONO": "C4_3518701_003" }, "geometry": { "type": "Point", "coordinates": [ -46.2489031, -23.984782986127495 ] } }
-]
-}

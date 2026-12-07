@@ -1,8 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "C4_3541406_002",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "CNPJ": "20356359000103", "IDCIDADE": "PRESIDENTE_PRUDENTE", "NOMEFANTASIA": "SOS_MOTOS", "RAZAOSOCIAL": "R_A_DA_SILVA_SOS_MOTOS", "ENDEE": "RUA_ALFA_BOSCOLI46__JARDIM_VILA_REAL_19063-410", "LATITUDE": -22.1325237, "LONGITUDE": -51.4455005, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR M2", "PRIORIDADE": "URGENTE", "PESO": 1.0, "ID_POLIGONO": "C4_3541406_002" }, "geometry": { "type": "Point", "coordinates": [ -51.4455005, -22.132523685859073 ] } }
-]
-}

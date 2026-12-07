@@ -1,8 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "C4_3548708_004",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "CNPJ": "35438513000163", "IDCIDADE": "SAO BERNARDO DO CAMPO", "NOMEFANTASIA": "RAFAEL_COSTA_DE_MIRANDA", "RAZAOSOCIAL": "RAFAEL_COSTA_DE_MIRANDA_32505444854", "ENDEE": "RUA PIAUÍ, 223, ALVARENGA, 09856-480, SÃO BERNARDO DO CAMPO, SP, BRASIL", "LATITUDE": -23.7466647, "LONGITUDE": -46.6167894, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T2", "PRIORIDADE": "URGENTE", "PESO": 1.0, "ID_POLIGONO": "C4_3548708_004" }, "geometry": { "type": "Point", "coordinates": [ -46.6167894, -23.746664686081669 ] } }
-]
-}

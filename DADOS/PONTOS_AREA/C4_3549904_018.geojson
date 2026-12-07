@@ -1,8 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "C4_3549904_018",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "CNPJ": "46129253000160", "IDCIDADE": "SAO_JOSE_DOS_CAMPOS", "NOMEFANTASIA": null, "RAZAOSOCIAL": "J_H_DA_SILVA_COMERCIO_E_SERVICOS", "ENDEE": "RUA_OSCAR FLORENTINO_97_JARDIM TORRAO DE OURO_12229-150_SAO_JOSE_DOS_CAMPOS", "LATITUDE": -23.265886, "LONGITUDE": -45.8661827, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR M2", "PRIORIDADE": "URGENTE", "PESO": 1.0, "ID_POLIGONO": "C4_3549904_018" }, "geometry": { "type": "Point", "coordinates": [ -45.8661827, -23.265885985999059 ] } }
-]
-}

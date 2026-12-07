@@ -1,8 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "C4_3533502_001",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "CNPJ": "28164022000106", "IDCIDADE": "NOVO HORIZONTE", "NOMEFANTASIA": "ROBSON__GOMES", "RAZAOSOCIAL": "28.164.022_ALINE_GOMES_DA_SILVA_LOPES", "ENDEE": "RUA JOSÉ RUIS GALINDO, 1146, RESIDENCIAL IZALTINA MARIA RIBEIRO RONCOLETTA, 14967-510, NOVO HORIZONTE, SP, BRASIL", "LATITUDE": -21.4634329, "LONGITUDE": -49.205492, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T4+T5+M1+M2", "PRIORIDADE": "URGENTE", "PESO": 4.0, "ID_POLIGONO": "C4_3533502_001" }, "geometry": { "type": "Point", "coordinates": [ -49.205492, -21.463432885814193 ] } }
-]
-}

@@ -1,8 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "C4_3544301_001",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "CNPJ": "53270486000144", "IDCIDADE": "ROSEIRA", "NOMEFANTASIA": null, "RAZAOSOCIAL": "A_L_DE_SOUZA_PEREIRA_LTDA", "ENDEE": "RUA_JOÃO BATISTA DE SOUZA_2280_VELOSO_12582-150_ROSEIRA", "LATITUDE": -22.8830019, "LONGITUDE": -45.2805021, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T3", "PRIORIDADE": "URGENTE", "PESO": 1.0, "ID_POLIGONO": "C4_3544301_001" }, "geometry": { "type": "Point", "coordinates": [ -45.2805021, -22.883001885943045 ] } }
-]
-}

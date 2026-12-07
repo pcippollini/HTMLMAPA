@@ -1,8 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "C4_3534401_007",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "CNPJ": "10245890000155", "IDCIDADE": "OSASCO", "NOMEFANTASIA": null, "RAZAOSOCIAL": "BIGNOA_PRODUTOS_ORTOPEDICOS_LTDA", "ENDEE": "RUA ARTUR AZEVEDO, 288, LOTE 46 QUADRAG, SANTA MARIA, 06149-270, OSASCO, SP, BRASIL", "LATITUDE": -23.5792575, "LONGITUDE": -46.8135989, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T3", "PRIORIDADE": "URGENTE", "PESO": 1.0, "ID_POLIGONO": "C4_3534401_007" }, "geometry": { "type": "Point", "coordinates": [ -46.8135989, -23.579257486051397 ] } }
-]
-}

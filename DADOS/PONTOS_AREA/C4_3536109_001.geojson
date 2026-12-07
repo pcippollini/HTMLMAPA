@@ -1,8 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "C4_3536109_001",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "CNPJ": "55068186000102", "IDCIDADE": "PARDINHO", "NOMEFANTASIA": "SABRINA_BURGOS_ANACLETO_DE_OLIVEIRA", "RAZAOSOCIAL": "MR_TERRAPLANAGEM_E_LOCACAO_DE_MAQUINAS_LTDA", "ENDEE": "RUA DOMINGOS VIEIRA PINTO, 130, JARDIM SÃO JOÃO, 18640-126, PARDINHO, SP, BRASIL", "LATITUDE": -23.088783, "LONGITUDE": -48.3688287, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR M1+M2", "PRIORIDADE": "URGENTE", "PESO": 2.0, "ID_POLIGONO": "C4_3536109_001" }, "geometry": { "type": "Point", "coordinates": [ -48.3688287, -23.088782985972092 ] } }
-]
-}

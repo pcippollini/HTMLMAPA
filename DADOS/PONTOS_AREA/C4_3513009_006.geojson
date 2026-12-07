@@ -1,8 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "C4_3513009_006",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "CNPJ": "25309312000102", "IDCIDADE": "COTIA", "NOMEFANTASIA": "MONICA_ALMEIDA_GIANNOTTI", "RAZAOSOCIAL": "COBALT_ASSESSORIA_EMPRESARIAL_LTDA", "ENDEE": "AVENIDA SANTA PAULA, 67, JARDIM SANTA PAULA, 06720-380, COTIA, SP, BRASIL", "LATITUDE": -23.6270072, "LONGITUDE": -46.9761775, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T4+M1", "PRIORIDADE": "URGENTE", "PESO": 2.0, "ID_POLIGONO": "C4_3513009_006" }, "geometry": { "type": "Point", "coordinates": [ -46.9761775, -23.627007186059895 ] } }
-]
-}

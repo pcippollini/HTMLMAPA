@@ -1,8 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "C4_3503208_004",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "CNPJ": "46359628000189", "IDCIDADE": "ARARAQUARA", "NOMEFANTASIA": "46.359.628_JETER_GONCALVES_FERNANDES", "RAZAOSOCIAL": "GF_C0NSULTORIAS", "ENDEE": "AVENIDA_CLOVIS_AMERICO_FERNANDES_DE_ABREU599__RESIDENCIAL_ACAPULCO_14804-258", "LATITUDE": -21.77536, "LONGITUDE": -48.2088249, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T4+T5+M2", "PRIORIDADE": "URGENTE", "PESO": 3.0, "ID_POLIGONO": "C4_3503208_004" }, "geometry": { "type": "Point", "coordinates": [ -48.2088249, -21.775359985831514 ] } }
-]
-}

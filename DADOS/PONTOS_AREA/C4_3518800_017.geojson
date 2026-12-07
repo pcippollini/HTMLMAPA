@@ -1,9 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "C4_3518800_017",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "CNPJ": "30523388000176", "IDCIDADE": "Guarulhos", "NOMEFANTASIA": "DAYANE MIRANDA BOUTIQUE", "RAZAOSOCIAL": "DAYANE DE CASSIA MIRANDA 38816388811", "ENDEE": "DAVID CORRÊA, 1662, RECREIO SÃO JORGE, 07144-330, Guarulhos, SP, BRASIL", "LATITUDE": -23.4000081, "LONGITUDE": -46.5233494, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T3", "PRIORIDADE": "URGENTE", "PESO": 1.0, "ID_POLIGONO": "C4_3518800_017" }, "geometry": { "type": "Point", "coordinates": [ -46.5233494, -23.400008086020758 ] } },
-{ "type": "Feature", "properties": { "CNPJ": "14244246000113", "IDCIDADE": "Guarulhos", "NOMEFANTASIA": "JN MULTIESCOLHA", "RAZAOSOCIAL": "JOSIMAR ARRUDA NOVAES 11256468886", "ENDEE": "SANTA CATARINA, 192, RECREIO SÃO JORGE, 07144-270, Guarulhos, SP, BRASIL", "LATITUDE": -23.4002809, "LONGITUDE": -46.5234592, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T3", "PRIORIDADE": "URGENTE", "PESO": 1.0, "ID_POLIGONO": "C4_3518800_017" }, "geometry": { "type": "Point", "coordinates": [ -46.5234592, -23.400280886020806 ] } }
-]
-}

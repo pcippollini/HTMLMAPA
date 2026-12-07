@@ -1,8 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "C4_3549904_014",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "CNPJ": "56024308000121", "IDCIDADE": "SAO_JOSE_DOS_CAMPOS", "NOMEFANTASIA": "JASMINE_COSMETICOS", "RAZAOSOCIAL": "56.024.308_YASMIN_CAROLINE_SILVA_DOS_SANTOS", "ENDEE": "AVENIDA_EDUARDO_LOURENCO_43_CAMPOS_DE_SAO_JOSE_12226-552_SAO_JOSE_DOS_CAMPOS_BRASIL", "LATITUDE": -23.2094339, "LONGITUDE": -45.8062067, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T4+T5", "PRIORIDADE": "URGENTE", "PESO": 2.0, "ID_POLIGONO": "C4_3549904_014" }, "geometry": { "type": "Point", "coordinates": [ -45.8062067, -23.209433885990283 ] } }
-]
-}

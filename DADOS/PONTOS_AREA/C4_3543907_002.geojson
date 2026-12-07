@@ -1,9 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "C4_3543907_002",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "CNPJ": "51700665000149", "IDCIDADE": "RIO_CLARO", "NOMEFANTASIA": null, "RAZAOSOCIAL": "51.700.665_ALAN_HENRIQUE_DE_SOUZA_VILETE", "ENDEE": "AVENIDA_11 F_594_PARQUE FLORIDA_13507-012_RIO_CLARO", "LATITUDE": -22.441774, "LONGITUDE": -47.5454488, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T2+T4+T5+M1+M2", "PRIORIDADE": "URGENTE", "PESO": 5.0, "ID_POLIGONO": "C4_3543907_002" }, "geometry": { "type": "Point", "coordinates": [ -47.5454488, -22.441773985889448 ] } },
-{ "type": "Feature", "properties": { "CNPJ": "36934786000161", "IDCIDADE": "RIO CLARO", "NOMEFANTASIA": "MB_MANUTENCAO", "RAZAOSOCIAL": "MARCOS_JOSE_BEZ_BIROLO", "ENDEE": "RUA 1 F, 217, PARQUE FLORIDA, 13507-002, RIO CLARO, SP, BRASIL", "LATITUDE": -22.4446896, "LONGITUDE": -47.546866, "EVOLUCAO": "CLIENTE PRIORITÁRIO", "O QUE FAZER": "APLICAR T1", "PRIORIDADE": "FAMPE", "PESO": 0.0, "ID_POLIGONO": "C4_3543907_002" }, "geometry": { "type": "Point", "coordinates": [ -47.546866, -22.444689585889787 ] } }
-]
-}
