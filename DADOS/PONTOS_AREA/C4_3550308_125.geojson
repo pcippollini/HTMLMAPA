@@ -1,8 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "C4_3550308_125",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "CNPJ": "62550896000130", "IDCIDADE": "SAO_PAULO", "NOMEFANTASIA": null, "RAZAOSOCIAL": "MH2_ENGENHARIA_E_PROJETOS_LTDA", "ENDEE": "RUA_AGRIM SUGAYA_1210_COLONIA_08260-030_SAO_PAULO", "LATITUDE": -23.5599622, "LONGITUDE": -46.4340678, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T5+M2", "PRIORIDADE": "URGENTE", "PESO": 2.0, "ID_POLIGONO": "C4_3550308_125" }, "geometry": { "type": "Point", "coordinates": [ -46.4340678, -23.559962186047976 ] } }
-]
-}

@@ -1,9 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "C4_3550308_169",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "CNPJ": "53361679000100", "IDCIDADE": "SAO PAULO", "NOMEFANTASIA": "ADEGA_HELIAN", "RAZAOSOCIAL": "53.361.679_CLEUSA_VIEIRA_DA_SILVA_SANTOS", "ENDEE": "RUA EDMUNDO ABREU, 64, JARDIM HELIAN, 08265-110, SÃO PAULO, SP, BRASIL", "LATITUDE": -23.576042, "LONGITUDE": -46.4526485, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T3", "PRIORIDADE": "URGENTE", "PESO": 1.0, "ID_POLIGONO": "C4_3550308_169" }, "geometry": { "type": "Point", "coordinates": [ -46.4526485, -23.576041986050814 ] } },
-{ "type": "Feature", "properties": { "CNPJ": "51930479000104", "IDCIDADE": "São Paulo", "NOMEFANTASIA": "ABNER CAVALCANTE", "RAZAOSOCIAL": "SEVION ENGENHARIA LTDA", "ENDEE": "ADRIANO BERTOZZI, 624, JARDIM HELIAN, 08265-000, São Paulo, SP, BRASIL", "LATITUDE": -23.5719736, "LONGITUDE": -46.4520564, "EVOLUCAO": "JORNADA", "O QUE FAZER": "APLICAR T3", "PRIORIDADE": "NORMATIVA", "PESO": 0.0, "ID_POLIGONO": "C4_3550308_169" }, "geometry": { "type": "Point", "coordinates": [ -46.4520564, -23.571973586050085 ] } }
-]
-}

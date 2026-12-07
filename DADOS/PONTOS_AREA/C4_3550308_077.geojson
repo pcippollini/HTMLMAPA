@@ -1,8 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "C4_3550308_077",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "CNPJ": "33429892000108", "IDCIDADE": "SAO_PAULO", "NOMEFANTASIA": "R.O._CUNHA_COMERCIO_DE_ALIMENTOS_E_HORTIFRUTI", "RAZAOSOCIAL": "JOAO_DIAS_ALIMENTOS", "ENDEE": "RUA_ITAPAIUNA2935__JARDIM_MORUMBI_04724-003", "LATITUDE": -23.6312879, "LONGITUDE": -46.7279006, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T4+T5+M1+M2", "PRIORIDADE": "URGENTE", "PESO": 4.0, "ID_POLIGONO": "C4_3550308_077" }, "geometry": { "type": "Point", "coordinates": [ -46.7279006, -23.631287886060647 ] } }
-]
-}

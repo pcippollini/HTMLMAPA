@@ -1,8 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "C4_3552502_004",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "CNPJ": "48170908000170", "IDCIDADE": "SUZANO", "NOMEFANTASIA": "48.170.908_MARGARETE_APARECIDA_GALUPO_DINIZ", "RAZAOSOCIAL": "MARGARETE_APARECIDA_GALUPO_DINIZ_33839373808", "ENDEE": "RUA_MANOEL_ALABARCE_LOPES50__PARQUE_RESIDENCIAL_CASA_BRANCA_08663-495", "LATITUDE": -23.5712157, "LONGITUDE": -46.3295765, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T4+T5+M1+M2", "PRIORIDADE": "URGENTE", "PESO": 4.0, "ID_POLIGONO": "C4_3552502_004" }, "geometry": { "type": "Point", "coordinates": [ -46.3295765, -23.571215686050007 ] } }
-]
-}

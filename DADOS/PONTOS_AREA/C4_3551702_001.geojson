@@ -1,8 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "C4_3551702_001",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "CNPJ": "46925868000101", "IDCIDADE": "SERTAOZINHO", "NOMEFANTASIA": "PAMELA_PAULA_GOMES_AGOSTINHO", "RAZAOSOCIAL": "46.925.868_PAMELA_PAULA_GOMES_AGOSTINHO", "ENDEE": "RUA ADOLPHO KROLL, 104, CONJUNTO HABITACIONAL ANTÔNIO PEDRO ORTOLAN, 14177-260, SERTÃOZINHO, SP, BRASIL", "LATITUDE": -21.1266281, "LONGITUDE": -48.0170956, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T2+T4+T5+M1+M2", "PRIORIDADE": "URGENTE", "PESO": 5.0, "ID_POLIGONO": "C4_3551702_001" }, "geometry": { "type": "Point", "coordinates": [ -48.0170956, -21.126628085802619 ] } }
-]
-}

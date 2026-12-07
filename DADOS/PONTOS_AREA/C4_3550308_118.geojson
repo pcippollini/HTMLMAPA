@@ -1,8 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "C4_3550308_118",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "CNPJ": "25069814000103", "IDCIDADE": "SAO_PAULO", "NOMEFANTASIA": null, "RAZAOSOCIAL": "ERP_CONSULTORIA_EMPRESARIAL_LTDA", "ENDEE": "RUA_PROF ANTÔNIO PEIXOTO_351_JARDIM JAU_03702-010_SAO_PAULO", "LATITUDE": -23.513771, "LONGITUDE": -46.5474631, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T4+T5", "PRIORIDADE": "URGENTE", "PESO": 2.0, "ID_POLIGONO": "C4_3550308_118" }, "geometry": { "type": "Point", "coordinates": [ -46.5474631, -23.513770986040008 ] } }
-]
-}

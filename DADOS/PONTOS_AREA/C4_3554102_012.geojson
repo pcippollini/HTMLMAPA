@@ -1,8 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "C4_3554102_012",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "CNPJ": "15458576000174", "IDCIDADE": "Taubaté", "NOMEFANTASIA": "LIGEIRINHO FUNILARIA E PINTURA", "RAZAOSOCIAL": "F. V. DA SILVA FUNILARIA E PINTURA", "ENDEE": "CTI, 265, JARDIM MARIETA, 12040-160, Taubaté, SP, BRASIL", "LATITUDE": -23.027425, "LONGITUDE": -45.6064633, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T2", "PRIORIDADE": "URGENTE", "PESO": 1.0, "ID_POLIGONO": "C4_3554102_012" }, "geometry": { "type": "Point", "coordinates": [ -45.6064633, -23.027424985963119 ] } }
-]
-}

@@ -1,8 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "C4_3554102_011",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "CNPJ": "52474791000195", "IDCIDADE": "TAUBATE", "NOMEFANTASIA": "WILSON_RICARDO_ANANIAS", "RAZAOSOCIAL": "WILSON_RICARDO_ANANIAS", "ENDEE": "RODOLPHO_GALVAO_DE_OLIVEIRA20__PIRACANGAGUA_12042-215", "LATITUDE": -23.0416501, "LONGITUDE": -45.6143588, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T3", "PRIORIDADE": "URGENTE", "PESO": 1.0, "ID_POLIGONO": "C4_3554102_011" }, "geometry": { "type": "Point", "coordinates": [ -45.6143588, -23.041650085965234 ] } }
-]
-}

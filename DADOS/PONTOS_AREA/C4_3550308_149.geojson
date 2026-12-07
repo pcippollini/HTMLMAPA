@@ -1,8 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "C4_3550308_149",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "CNPJ": "50095320000140", "IDCIDADE": "SAO PAULO", "NOMEFANTASIA": null, "RAZAOSOCIAL": "FLEX_LABEL_ETIQUETAS_ADESIVAS_LTDA", "ENDEE": "RUA DR GENESIO PEREIRA, 35, ANDAR 2, CARANDIRU, 02028-040, SÃO PAULO, SP, BRASIL", "LATITUDE": -23.5080928, "LONGITUDE": -46.6186631, "EVOLUCAO": "JORNADA URGENTE", "O QUE FAZER": "APLICAR T3", "PRIORIDADE": "URGENTE", "PESO": 1.0, "ID_POLIGONO": "C4_3550308_149" }, "geometry": { "type": "Point", "coordinates": [ -46.6186631, -23.508092786039001 ] } }
-]
-}
