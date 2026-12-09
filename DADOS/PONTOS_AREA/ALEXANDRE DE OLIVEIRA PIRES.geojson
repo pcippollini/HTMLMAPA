@@ -4,6 +4,6 @@
 "crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
 "xy_coordinate_resolution": 1e-15,
 "features": [
-
+{ "type": "Feature", "properties": { "Q": "ALEXANDRE DE OLIVEIRA PIRES", "CNPJ": 44055737000187, "IDCIDADE": "BOTUCATU", "NOMEFANTASIA": "1438813878", "RAZAOSOCIAL": "ECOSOLAR SANTI LTDA", "ENDEE": "AVENIDA DOUTOR VITAL BRASIL, 856, VILA SAO LUCIO, 18603-193, BOTUCATU, SP, BRASIL", "LATITUDE": -22.883449, "LONGITUDE": -48.4526629, "EVOLUCAO": "NORMATIVO", "O QUE FAZER": "APLICAR T2", "PRIORIDADE": "NORMATIVO" }, "geometry": { "type": "Point", "coordinates": [ -48.4526629, -22.883449 ] } }
 ]
 }
